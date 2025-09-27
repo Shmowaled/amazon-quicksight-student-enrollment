@@ -13,7 +13,7 @@ The goal: Improve student satisfaction **without increasing course costs**.
 - Developed a data story
 
 ## 📊 Dashboard Preview
-![Dashboard Screenshot](screenshots/dashboard.png)
+![Dashboard Screenshot](ScreenShot-QuickSight-/Dashboard.png)
 
 ## ✅ Verified Questions
 - Which instructors got the best average evaluations?  
